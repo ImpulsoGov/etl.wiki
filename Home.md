@@ -1,0 +1,3 @@
+Esse repositório contém códigos de extração, tratamento e caregamento de dados **públicos** direta ou indiretamente relacionados ao Sistema Único de Saúde brasileiro, tendo como destino o banco de dados da [Impulso Gov](https://impulsogov.org/), e que disponibilizamos na nossa [API](https://github.com/ImpulsoGov/api-webapp).
+
+Para ver nossa documentação de dados restritos consulte [aqui](https://github.com/ImpulsoGov/bd/wiki).
